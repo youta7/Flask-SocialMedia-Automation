@@ -24,6 +24,7 @@
                 <span style="color: red;">[{{ error }}]</span>
             {% endfor %}
         </p>
+        <a href="{{ url_for('forgot_password') }}">Forgot Password? Click here to reset!</a>
         <p>{{ form.submit() }}</p>
     </form>
     <a href="{{ url_for('register') }}">Don't have an account? Click here to register!</a>
